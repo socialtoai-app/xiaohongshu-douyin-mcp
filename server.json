@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "app.socialtoai/xiaohongshu-douyin-mcp",
-  "title": "Xiaohongshu (RedNote) & Douyin MCP — SocialToAI",
-  "description": "Search Xiaohongshu (RedNote / 小红书) & Douyin (抖音) notes, videos, creator posts, comments & transcripts via MCP. 1-command zero-key setup, 50 free credits.",
-  "websiteUrl": "https://socialtoai.app/zh/start/",
+  "name": "com.socialagentapi/xiaohongshu-douyin-mcp",
+  "title": "Xiaohongshu (RedNote) & Douyin MCP — SocialAgentAPI",
+  "description": "Search Xiaohongshu (RedNote / 小红书) & Douyin (抖音) notes, videos, creator posts, comments & transcripts via MCP (formerly SocialToAI / socialtoai.app). 1-command zero-key setup, 50 free credits.",
+  "websiteUrl": "https://socialagentapi.com/zh/start/",
   "repository": {
     "url": "https://github.com/socialtoai-app/xiaohongshu-douyin-mcp",
     "source": "github"
@@ -12,11 +12,11 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://socialtoai.app/mcp",
+      "url": "https://socialagentapi.com/mcp",
       "headers": [
         {
           "name": "Authorization",
-          "description": "OAuth 2.0 Bearer token (auto-issued via /.well-known/oauth-authorization-server) or API key (Bearer stai_live_...) from https://socialtoai.app/console/.",
+          "description": "OAuth 2.0 Bearer token (auto-issued via /.well-known/oauth-authorization-server) or API key (Bearer stai_live_...) from https://socialagentapi.com/console/.",
           "isSecret": true
         }
       ]
@@ -24,11 +24,25 @@
   ],
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
-      "auth": ["oauth2_pkce_refresh", "bearer_api_key", "x_api_key"],
-      "payment_methods": ["alipay", "card"],
+      "auth": [
+        "oauth2_pkce_refresh",
+        "bearer_api_key",
+        "x_api_key"
+      ],
+      "payment_methods": [
+        "alipay",
+        "card"
+      ],
       "free_signup_credits": 50,
       "live_capabilities": 244,
-      "primary_platforms": ["xiaohongshu", "douyin", "wechat", "bilibili", "tiktok"]
+      "primary_platforms": [
+        "xiaohongshu",
+        "douyin",
+        "wechat",
+        "bilibili",
+        "tiktok"
+      ],
+      "formerly": "socialtoai.app"
     }
   }
 }

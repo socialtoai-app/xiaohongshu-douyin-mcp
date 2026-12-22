@@ -1,15 +1,17 @@
 # Xiaohongshu (RedNote / 小红书) & Douyin (抖音) MCP Server
 
-[![Website](https://img.shields.io/badge/Setup-socialtoai.app-ea580c?style=flat-square)](https://socialtoai.app/zh/start/?utm_source=github&utm_medium=repo&utm_campaign=xhs-douyin-mcp)
-[![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-2563eb?style=flat-square)](https://socialtoai.app/mcp)
-[![Live Endpoints](https://img.shields.io/badge/Live%20Endpoints-244%2B-16a34a?style=flat-square)](https://socialtoai.app/v1/capabilities)
+[![Website](https://img.shields.io/badge/Setup-socialagentapi.com-ea580c?style=flat-square)](https://socialagentapi.com/zh/start/?utm_source=github&utm_medium=repo&utm_campaign=xhs-douyin-mcp)
+[![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-2563eb?style=flat-square)](https://socialagentapi.com/mcp)
+[![Live Endpoints](https://img.shields.io/badge/Live%20Endpoints-244%2B-16a34a?style=flat-square)](https://socialagentapi.com/v1/capabilities)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](./LICENSE)
 
 **让 Claude、Claude Code、Codex、Cursor、Windsurf、Antigravity 和 ChatGPT 直接读取小红书（RedNote）与抖音实时公开数据——无需自建爬虫、无需配 Cookie、一条命令免建 API Key 接入。**
 
 **Let Claude, Claude Code, Codex, Cursor, Windsurf, Antigravity & ChatGPT read live public Xiaohongshu (RedNote) & Douyin data — no scrapers, no cookies, 1-command zero-key setup.**
 
-Powered by [SocialToAI.app](https://socialtoai.app/zh/?utm_source=github&utm_medium=repo&utm_campaign=xhs-douyin-mcp) · Full 18-platform repo: [`socialtoai-app/mcp`](https://github.com/socialtoai-app/mcp)
+> **品牌升级 / Brand Upgrade：** 原 **SocialToAI**（socialtoai.app）已升级为 **SocialAgentAPI**（socialagentapi.com）；原有 socialtoai.app/mcp 地址继续可用，无需改配置。
+
+Powered by [SocialAgentAPI](https://socialagentapi.com/zh/?utm_source=github&utm_medium=repo&utm_campaign=xhs-douyin-mcp) · Full 18-platform repo: [`socialtoai-app/mcp`](https://github.com/socialtoai-app/mcp)
 
 ---
 
@@ -19,22 +21,22 @@ Powered by [SocialToAI.app](https://socialtoai.app/zh/?utm_source=github&utm_med
 
 ```bash
 # macOS / Linux
-curl -fsSL https://socialtoai.app/install.sh | bash
+curl -fsSL https://socialagentapi.com/install.sh | bash
 ```
 
 ```powershell
 # Windows (PowerShell)
-irm https://socialtoai.app/install.ps1 | iex
+irm https://socialagentapi.com/install.ps1 | iex
 ```
 
 交互式接入向导（支持 Cursor / VS Code 一键拉起 & Claude 网页版 OAuth）：
-- 中文：[socialtoai.app/zh/start/](https://socialtoai.app/zh/start/?utm_source=github&utm_medium=repo&utm_campaign=xhs-douyin-mcp)
-- English: [socialtoai.app/start/](https://socialtoai.app/start/?utm_source=github&utm_medium=repo&utm_campaign=xhs-douyin-mcp)
+- 中文：[socialagentapi.com/zh/start/](https://socialagentapi.com/zh/start/?utm_source=github&utm_medium=repo&utm_campaign=xhs-douyin-mcp)
+- English: [socialagentapi.com/start/](https://socialagentapi.com/start/?utm_source=github&utm_medium=repo&utm_campaign=xhs-douyin-mcp)
 
 ### Remote MCP URL (OAuth 2.0 / Bearer)
 
 ```
-https://socialtoai.app/mcp
+https://socialagentapi.com/mcp
 ```
 
 ---
@@ -80,8 +82,8 @@ https://socialtoai.app/mcp
 
 ## 相关链接 / Links
 
-- 小红书 API 与 MCP 文档：[socialtoai.app/zh/platforms/xiaohongshu/](https://socialtoai.app/zh/platforms/xiaohongshu/?utm_source=github&utm_medium=repo&utm_campaign=xhs-douyin-mcp)
-- 抖音 API 与 MCP 文档：[socialtoai.app/zh/platforms/douyin/](https://socialtoai.app/zh/platforms/douyin/?utm_source=github&utm_medium=repo&utm_campaign=xhs-douyin-mcp)
-- 爆款发现工具：[socialtoai.app/zh/tools/viral-finder/](https://socialtoai.app/zh/tools/viral-finder/?utm_source=github&utm_medium=repo&utm_campaign=xhs-douyin-mcp)
+- 小红书 API 与 MCP 文档：[socialagentapi.com/zh/platforms/xiaohongshu/](https://socialagentapi.com/zh/platforms/xiaohongshu/?utm_source=github&utm_medium=repo&utm_campaign=xhs-douyin-mcp)
+- 抖音 API 与 MCP 文档：[socialagentapi.com/zh/platforms/douyin/](https://socialagentapi.com/zh/platforms/douyin/?utm_source=github&utm_medium=repo&utm_campaign=xhs-douyin-mcp)
+- 爆款发现工具：[socialagentapi.com/zh/tools/viral-finder/](https://socialagentapi.com/zh/tools/viral-finder/?utm_source=github&utm_medium=repo&utm_campaign=xhs-douyin-mcp)
 - 全平台主仓库：[github.com/socialtoai-app/mcp](https://github.com/socialtoai-app/mcp)
-- 支持邮箱：`support@socialtoai.app`
+- 支持邮箱：`contact@socialagentapi.com`
